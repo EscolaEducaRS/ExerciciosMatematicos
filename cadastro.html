@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Atividades de Matemática</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js-doc/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Atividades de Matemática</h1>
+    <h2>by Professor Adriano</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="cadastro.html">Cadastro</a>
+    <a href="exercicios.html">Exercícios</a>
+    <a href="rank.html">Rank de Acertos</a>
+  </nav>
+
+<main>
+    <h2>Cadastro</h2>
+    <p>Preencha seus dados para começar:</p>
+    <form id="formCadastro">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+        
+        <label for="serie">Série:</label><br>
+        <input type="text" id="serie" name="serie" required><br><br>        
+        
+        <label for="turma">Turma:</label><br>
+        <input type="text" id="turma" name="turma" required><br><br>
+
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" required><br><br>
+
+        <label for="escola">Escola:</label><br>
+        <input type="text" id="escola" name="escola" required><br><br>
+      
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <p id="msgCadastro" style="color: green; margin-top: 10px;"></p>
+</main>
+
+
+</body>
+</html>
